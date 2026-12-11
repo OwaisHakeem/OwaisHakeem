@@ -53,3 +53,4 @@ I'm always happy to talk about research or possible collaborations.
 - ORCID: [0000-0003-4986-1971](https://orcid.org/0000-0003-4986-1971)
 - Google Scholar: [Owais Hakeem](https://scholar.google.com/citations?user=_fR8uaIAAAAJ)
 - Ulster University profile: [pure.ulster.ac.uk](https://pure.ulster.ac.uk/en/persons/owais-hakeem)
+- LinkedIn: [Owais Hakeem](https://www.linkedin.com/in/owais-hakeem-15a25b63/)
